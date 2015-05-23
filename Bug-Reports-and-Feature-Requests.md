@@ -4,6 +4,8 @@ Please read all of the below information before posting an issue.
 
 If you would like to fix the bug or add a feature yourself, you can create pull request for it while you work on it. This will allow us to track your progress and will prevent any last-minute issues that could have been fixed sooner.
 
+For new features or ideas, you may discuss them on our [forums](https://community.pyratron.com/viewforum.php?f=6).
+
 ## What makes a good issue/feature?
 
  - A clear definition of the bug that needs to be fixed, or the feature you want added.
