@@ -5,5 +5,5 @@ Welcome to the Bricklayer development wiki! This is the hub for any information 
 * Contributing to Bricklayer (Tutorials)
    * [Forking the project and submitting changes](https://community.pyratron.com/viewtopic.php?f=6&t=11)
    * [Code design guidelines](https://github.com/Cyral/Bricklayer/wiki/Code-design-guidelines)
-   * [How the file structure works](https://github.com/Cyral/Bricklayer/wiki/How-the-file-structure-is-organized)
+   * [How the file structure works](https://github.com/Pyratron/Bricklayer/wiki/Project-Structure)
    * Neoforce (UI) Tutorial - Coming Soon
